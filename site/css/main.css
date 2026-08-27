@@ -319,6 +319,10 @@ img,svg{max-width:100%;height:auto;}
       padding-left: 4px; }
 }
 
+.random-test {
+   display: block;
+}
+
 @media only screen and (orientation: portrait) {
     .post-link {
       display: block; }
