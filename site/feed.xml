@@ -11,6 +11,15 @@
   </image>
 
 <item>
+<title>Another Image Test</title>
+<link>https://vitalik.ca/general/2026/11/30/another_image_test.html</link>
+<guid>https://vitalik.ca/general/2026/11/30/another_image_test.html</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
 <title>Ethereum/Gnosis Powered Editor 👩‍🏭 🩷</title>
 <link>https://vitalik.ca/general/2026/08/27/ethereumgnosis_powered_editor_.html</link>
 <guid>https://vitalik.ca/general/2026/08/27/ethereumgnosis_powered_editor_.html</guid>
@@ -56,18 +65,9 @@
 
 
 <item>
-<title>Obfuscation (Part II): Diamond iOs</title>
-<link>https://vitalik.ca/general/2026/08/13/obfuscation_part_ii_diamond_ios.html</link>
-<guid>https://vitalik.ca/general/2026/08/13/obfuscation_part_ii_diamond_ios.html</guid>
-<pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
-<description></description>
-</item>
-
-
-<item>
-<title>AnotherVBFormulaList</title>
-<link>https://vitalik.ca/general/2026/08/13/anothervbformulalist.html</link>
-<guid>https://vitalik.ca/general/2026/08/13/anothervbformulalist.html</guid>
+<title>WoW</title>
+<link>https://vitalik.ca/general/2026/08/13/wow.html</link>
+<guid>https://vitalik.ca/general/2026/08/13/wow.html</guid>
 <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -92,6 +92,24 @@
 
 
 <item>
+<title>Obfuscation (Part II): Diamond iOs</title>
+<link>https://vitalik.ca/general/2026/08/13/obfuscation_part_ii_diamond_ios.html</link>
+<guid>https://vitalik.ca/general/2026/08/13/obfuscation_part_ii_diamond_ios.html</guid>
+<pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
+<title>AnotherVBFormulaList</title>
+<link>https://vitalik.ca/general/2026/08/13/anothervbformulalist.html</link>
+<guid>https://vitalik.ca/general/2026/08/13/anothervbformulalist.html</guid>
+<pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
 <title>ObSWithGap</title>
 <link>https://vitalik.ca/general/2026/08/13/obswithgap.html</link>
 <guid>https://vitalik.ca/general/2026/08/13/obswithgap.html</guid>
@@ -110,36 +128,9 @@
 
 
 <item>
-<title>WoW</title>
-<link>https://vitalik.ca/general/2026/08/13/wow.html</link>
-<guid>https://vitalik.ca/general/2026/08/13/wow.html</guid>
-<pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
-<description></description>
-</item>
-
-
-<item>
-<title>Formula in the wild part 2</title>
-<link>https://vitalik.ca/general/2026/08/12/formula_in_the_wild_part_2.html</link>
-<guid>https://vitalik.ca/general/2026/08/12/formula_in_the_wild_part_2.html</guid>
-<pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-<description></description>
-</item>
-
-
-<item>
-<title>ddocs_export_2</title>
-<link>https://vitalik.ca/general/2026/08/12/ddocsexport2.html</link>
-<guid>https://vitalik.ca/general/2026/08/12/ddocsexport2.html</guid>
-<pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-<description></description>
-</item>
-
-
-<item>
-<title>AStages</title>
-<link>https://vitalik.ca/general/2026/08/12/astages.html</link>
-<guid>https://vitalik.ca/general/2026/08/12/astages.html</guid>
+<title>Formula In the Wild3</title>
+<link>https://vitalik.ca/general/2026/08/12/formula_in_the_wild3.html</link>
+<guid>https://vitalik.ca/general/2026/08/12/formula_in_the_wild3.html</guid>
 <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -155,9 +146,27 @@
 
 
 <item>
-<title>Formula In the Wild3</title>
-<link>https://vitalik.ca/general/2026/08/12/formula_in_the_wild3.html</link>
-<guid>https://vitalik.ca/general/2026/08/12/formula_in_the_wild3.html</guid>
+<title>Formula in the wild part 2</title>
+<link>https://vitalik.ca/general/2026/08/12/formula_in_the_wild_part_2.html</link>
+<guid>https://vitalik.ca/general/2026/08/12/formula_in_the_wild_part_2.html</guid>
+<pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
+<title>AStages</title>
+<link>https://vitalik.ca/general/2026/08/12/astages.html</link>
+<guid>https://vitalik.ca/general/2026/08/12/astages.html</guid>
+<pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
+<title>ddocs_export_2</title>
+<link>https://vitalik.ca/general/2026/08/12/ddocsexport2.html</link>
+<guid>https://vitalik.ca/general/2026/08/12/ddocsexport2.html</guid>
 <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -821,18 +830,18 @@
 
 
 <item>
-<title>收入-邪恶曲线：思考“公共物品融资优先”的另一种方式</title>
-<link>https://vitalik.ca/general/2022/10/28/revenue_evil_zhCN.html</link>
-<guid>https://vitalik.ca/general/2022/10/28/revenue_evil_zhCN.html</guid>
+<title>我在加密世界的一些个人体验</title>
+<link>https://vitalik.ca/general/2022/10/28/ux_zhCN.html</link>
+<guid>https://vitalik.ca/general/2022/10/28/ux_zhCN.html</guid>
 <pubDate>Fri, 28 Oct 2022 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
 
 <item>
-<title>我在加密世界的一些个人体验</title>
-<link>https://vitalik.ca/general/2022/10/28/ux_zhCN.html</link>
-<guid>https://vitalik.ca/general/2022/10/28/ux_zhCN.html</guid>
+<title>收入-邪恶曲线：思考“公共物品融资优先”的另一种方式</title>
+<link>https://vitalik.ca/general/2022/10/28/revenue_evil_zhCN.html</link>
+<guid>https://vitalik.ca/general/2022/10/28/revenue_evil_zhCN.html</guid>
 <pubDate>Fri, 28 Oct 2022 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -884,15 +893,6 @@
 
 
 <item>
-<title>The different types of ZK-EVMs</title>
-<link>https://vitalik.ca/general/2022/08/04/zkevm.html</link>
-<guid>https://vitalik.ca/general/2022/08/04/zkevm.html</guid>
-<pubDate>Thu, 04 Aug 2022 00:00:00 +0000</pubDate>
-<description></description>
-</item>
-
-
-<item>
 <title>Farklı ZK-EVM Türleri</title>
 <link>https://vitalik.ca/general/2022/08/04/zkevm_TR.html</link>
 <guid>https://vitalik.ca/general/2022/08/04/zkevm_TR.html</guid>
@@ -902,10 +902,10 @@
 
 
 <item>
-<title>「网络国家」之我见</title>
-<link>https://vitalik.ca/general/2022/07/13/networkstates_zhCN.html</link>
-<guid>https://vitalik.ca/general/2022/07/13/networkstates_zhCN.html</guid>
-<pubDate>Wed, 13 Jul 2022 00:00:00 +0000</pubDate>
+<title>The different types of ZK-EVMs</title>
+<link>https://vitalik.ca/general/2022/08/04/zkevm.html</link>
+<guid>https://vitalik.ca/general/2022/08/04/zkevm.html</guid>
+<pubDate>Thu, 04 Aug 2022 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
@@ -914,6 +914,15 @@
 <title>What do I think about network states?</title>
 <link>https://vitalik.ca/general/2022/07/13/networkstates.html</link>
 <guid>https://vitalik.ca/general/2022/07/13/networkstates.html</guid>
+<pubDate>Wed, 13 Jul 2022 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
+<title>「网络国家」之我见</title>
+<link>https://vitalik.ca/general/2022/07/13/networkstates_zhCN.html</link>
+<guid>https://vitalik.ca/general/2022/07/13/networkstates_zhCN.html</guid>
 <pubDate>Wed, 13 Jul 2022 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -1091,18 +1100,18 @@
 
 
 <item>
-<title>Blockchain voting is overrated among uninformed people but underrated among informed people</title>
-<link>https://vitalik.ca/general/2021/05/25/voting2.html</link>
-<guid>https://vitalik.ca/general/2021/05/25/voting2.html</guid>
+<title>La votación mediante blockchain está sobrevalorada entre personas desinformadas pero subestimada entre personas informadas</title>
+<link>https://vitalik.ca/general/2021/05/25/voting2_ES.html</link>
+<guid>https://vitalik.ca/general/2021/05/25/voting2_ES.html</guid>
 <pubDate>Tue, 25 May 2021 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
 
 <item>
-<title>La votación mediante blockchain está sobrevalorada entre personas desinformadas pero subestimada entre personas informadas</title>
-<link>https://vitalik.ca/general/2021/05/25/voting2_ES.html</link>
-<guid>https://vitalik.ca/general/2021/05/25/voting2_ES.html</guid>
+<title>Blockchain voting is overrated among uninformed people but underrated among informed people</title>
+<link>https://vitalik.ca/general/2021/05/25/voting2.html</link>
+<guid>https://vitalik.ca/general/2021/05/25/voting2.html</guid>
 <pubDate>Tue, 25 May 2021 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -1136,18 +1145,18 @@
 
 
 <item>
-<title>The Most Important Scarce Resource is Legitimacy</title>
-<link>https://vitalik.ca/general/2021/03/23/legitimacy.html</link>
-<guid>https://vitalik.ca/general/2021/03/23/legitimacy.html</guid>
+<title>El recurso escaso más importante es la legitimidad</title>
+<link>https://vitalik.ca/general/2021/03/23/legitimacy_ES.html</link>
+<guid>https://vitalik.ca/general/2021/03/23/legitimacy_ES.html</guid>
 <pubDate>Tue, 23 Mar 2021 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
 
 <item>
-<title>El recurso escaso más importante es la legitimidad</title>
-<link>https://vitalik.ca/general/2021/03/23/legitimacy_ES.html</link>
-<guid>https://vitalik.ca/general/2021/03/23/legitimacy_ES.html</guid>
+<title>The Most Important Scarce Resource is Legitimacy</title>
+<link>https://vitalik.ca/general/2021/03/23/legitimacy.html</link>
+<guid>https://vitalik.ca/general/2021/03/23/legitimacy.html</guid>
 <pubDate>Tue, 23 Mar 2021 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -1217,18 +1226,18 @@
 
 
 <item>
-<title>Why Proof of Stake (Nov 2020)</title>
-<link>https://vitalik.ca/general/2020/11/06/pos2020.html</link>
-<guid>https://vitalik.ca/general/2020/11/06/pos2020.html</guid>
+<title>為什麼權益證明棒棒的（2020 年十一月）</title>
+<link>https://vitalik.ca/general/2020/11/06/pos2020_zhTW.html</link>
+<guid>https://vitalik.ca/general/2020/11/06/pos2020_zhTW.html</guid>
 <pubDate>Fri, 06 Nov 2020 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
 
 <item>
-<title>為什麼權益證明棒棒的（2020 年十一月）</title>
-<link>https://vitalik.ca/general/2020/11/06/pos2020_zhTW.html</link>
-<guid>https://vitalik.ca/general/2020/11/06/pos2020_zhTW.html</guid>
+<title>Why Proof of Stake (Nov 2020)</title>
+<link>https://vitalik.ca/general/2020/11/06/pos2020.html</link>
+<guid>https://vitalik.ca/general/2020/11/06/pos2020.html</guid>
 <pubDate>Fri, 06 Nov 2020 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -1676,18 +1685,18 @@
 
 
 <item>
-<title>[Mirror] Bir Proof of Stake Tasarım Felsefesi</title>
-<link>https://vitalik.ca/general/2016/12/29/pos_design_TR.html</link>
-<guid>https://vitalik.ca/general/2016/12/29/pos_design_TR.html</guid>
+<title>[Mirror] A Proof of Stake Design Philosophy</title>
+<link>https://vitalik.ca/general/2016/12/29/pos_design.html</link>
+<guid>https://vitalik.ca/general/2016/12/29/pos_design.html</guid>
 <pubDate>Thu, 29 Dec 2016 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
 
 <item>
-<title>[Mirror] A Proof of Stake Design Philosophy</title>
-<link>https://vitalik.ca/general/2016/12/29/pos_design.html</link>
-<guid>https://vitalik.ca/general/2016/12/29/pos_design.html</guid>
+<title>[Mirror] Bir Proof of Stake Tasarım Felsefesi</title>
+<link>https://vitalik.ca/general/2016/12/29/pos_design_TR.html</link>
+<guid>https://vitalik.ca/general/2016/12/29/pos_design_TR.html</guid>
 <pubDate>Thu, 29 Dec 2016 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -1703,9 +1712,9 @@
 
 
 <item>
-<title>Na colusão</title>
-<link>https://vitalik.ca/general/2000/01/01/On_Collusion_Portuguese.html</link>
-<guid>https://vitalik.ca/general/2000/01/01/On_Collusion_Portuguese.html</guid>
+<title>Situazioni di collusione</title>
+<link>https://vitalik.ca/general/2000/01/01/On_Collusion_IT.html</link>
+<guid>https://vitalik.ca/general/2000/01/01/On_Collusion_IT.html</guid>
 <pubDate>Sat, 01 Jan 2000 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -1730,9 +1739,9 @@
 
 
 <item>
-<title>Situazioni di collusione</title>
-<link>https://vitalik.ca/general/2000/01/01/On_Collusion_IT.html</link>
-<guid>https://vitalik.ca/general/2000/01/01/On_Collusion_IT.html</guid>
+<title>Na colusão</title>
+<link>https://vitalik.ca/general/2000/01/01/On_Collusion_Portuguese.html</link>
+<guid>https://vitalik.ca/general/2000/01/01/On_Collusion_Portuguese.html</guid>
 <pubDate>Sat, 01 Jan 2000 00:00:00 +0000</pubDate>
 <description></description>
 </item>
