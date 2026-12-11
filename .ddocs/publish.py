@@ -13,6 +13,11 @@ PRE_HEADER = """
 # MathJax delimiter like \( needs FOUR backslashes here (Python halves them,
 # the JS string literal halves them again). '\\(' emits a bare '(' delimiter,
 # which typesets every prose parenthetical in every post as TeX.
+#
+# scripts/tex-svg.js is MathJax's tex-svg-full build: blogs don't ship the
+# extension files the lean build fetches (\textcolor etc.), and one failed fetch
+# untypesets the whole page. `packages` pins the lean defaults so posts render
+# unchanged.
 HEADER_TEMPLATE = """
 
 <link rel="stylesheet" type="text/css" href="$root/css/main.css">
@@ -20,7 +25,8 @@ HEADER_TEMPLATE = """
 <script>
 MathJax = {
   tex: {
-    inlineMath: [['\\\\(', '\\\\)']]
+    inlineMath: [['\\\\(', '\\\\)']],
+    packages: ['base', 'ams', 'newcommand', 'noundefined', 'require', 'autoload', 'configmacros']
   },
   svg: {
     fontCache: 'global',
