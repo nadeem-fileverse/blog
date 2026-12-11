@@ -20,6 +20,15 @@
 
 
 <item>
+<title>What AI math is like: a look into the sub-n-log-n multiplication algorithm</title>
+<link>https://vitalik.ca/general/2026/12/11/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</link>
+<guid>https://vitalik.ca/general/2026/12/11/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
 <title>Another Image Test</title>
 <link>https://vitalik.ca/general/2026/11/30/another_image_test.html</link>
 <guid>https://vitalik.ca/general/2026/11/30/another_image_test.html</guid>
@@ -74,24 +83,6 @@
 
 
 <item>
-<title>LeftRightAndCenter</title>
-<link>https://vitalik.ca/general/2026/08/13/leftrightandcenter.html</link>
-<guid>https://vitalik.ca/general/2026/08/13/leftrightandcenter.html</guid>
-<pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
-<description></description>
-</item>
-
-
-<item>
-<title>Obfuscation (Part II): Diamond iOs</title>
-<link>https://vitalik.ca/general/2026/08/13/obfuscation_part_ii_diamond_ios.html</link>
-<guid>https://vitalik.ca/general/2026/08/13/obfuscation_part_ii_diamond_ios.html</guid>
-<pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
-<description></description>
-</item>
-
-
-<item>
 <title>WoW</title>
 <link>https://vitalik.ca/general/2026/08/13/wow.html</link>
 <guid>https://vitalik.ca/general/2026/08/13/wow.html</guid>
@@ -101,9 +92,9 @@
 
 
 <item>
-<title>ObSWithGap</title>
-<link>https://vitalik.ca/general/2026/08/13/obswithgap.html</link>
-<guid>https://vitalik.ca/general/2026/08/13/obswithgap.html</guid>
+<title>LeftRightAndCenter</title>
+<link>https://vitalik.ca/general/2026/08/13/leftrightandcenter.html</link>
+<guid>https://vitalik.ca/general/2026/08/13/leftrightandcenter.html</guid>
 <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -119,9 +110,27 @@
 
 
 <item>
+<title>Obfuscation (Part II): Diamond iOs</title>
+<link>https://vitalik.ca/general/2026/08/13/obfuscation_part_ii_diamond_ios.html</link>
+<guid>https://vitalik.ca/general/2026/08/13/obfuscation_part_ii_diamond_ios.html</guid>
+<pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
 <title>AnotherVBFormulaList</title>
 <link>https://vitalik.ca/general/2026/08/13/anothervbformulalist.html</link>
 <guid>https://vitalik.ca/general/2026/08/13/anothervbformulalist.html</guid>
+<pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
+<title>ObSWithGap</title>
+<link>https://vitalik.ca/general/2026/08/13/obswithgap.html</link>
+<guid>https://vitalik.ca/general/2026/08/13/obswithgap.html</guid>
 <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -137,18 +146,18 @@
 
 
 <item>
-<title>HOMO</title>
-<link>https://vitalik.ca/general/2026/08/12/homo.html</link>
-<guid>https://vitalik.ca/general/2026/08/12/homo.html</guid>
+<title>Formula In the Wild3</title>
+<link>https://vitalik.ca/general/2026/08/12/formula_in_the_wild3.html</link>
+<guid>https://vitalik.ca/general/2026/08/12/formula_in_the_wild3.html</guid>
 <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
 
 <item>
-<title>AStages</title>
-<link>https://vitalik.ca/general/2026/08/12/astages.html</link>
-<guid>https://vitalik.ca/general/2026/08/12/astages.html</guid>
+<title>HOMO</title>
+<link>https://vitalik.ca/general/2026/08/12/homo.html</link>
+<guid>https://vitalik.ca/general/2026/08/12/homo.html</guid>
 <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -164,9 +173,9 @@
 
 
 <item>
-<title>Formula in the wild</title>
-<link>https://vitalik.ca/general/2026/08/12/formula_in_the_wild.html</link>
-<guid>https://vitalik.ca/general/2026/08/12/formula_in_the_wild.html</guid>
+<title>AStages</title>
+<link>https://vitalik.ca/general/2026/08/12/astages.html</link>
+<guid>https://vitalik.ca/general/2026/08/12/astages.html</guid>
 <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -182,19 +191,10 @@
 
 
 <item>
-<title>Formula In the Wild3</title>
-<link>https://vitalik.ca/general/2026/08/12/formula_in_the_wild3.html</link>
-<guid>https://vitalik.ca/general/2026/08/12/formula_in_the_wild3.html</guid>
+<title>Formula in the wild</title>
+<link>https://vitalik.ca/general/2026/08/12/formula_in_the_wild.html</link>
+<guid>https://vitalik.ca/general/2026/08/12/formula_in_the_wild.html</guid>
 <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-<description></description>
-</item>
-
-
-<item>
-<title>Another Blog Test</title>
-<link>https://vitalik.ca/general/2026/07/28/another_blog_test.html</link>
-<guid>https://vitalik.ca/general/2026/07/28/another_blog_test.html</guid>
-<pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
@@ -203,6 +203,15 @@
 <title>Another Blog Tests</title>
 <link>https://vitalik.ca/general/2026/07/28/another_blog_tests.html</link>
 <guid>https://vitalik.ca/general/2026/07/28/another_blog_tests.html</guid>
+<pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
+<title>Another Blog Test</title>
+<link>https://vitalik.ca/general/2026/07/28/another_blog_test.html</link>
+<guid>https://vitalik.ca/general/2026/07/28/another_blog_test.html</guid>
 <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -299,18 +308,18 @@
 
 
 <item>
-<title>On idea-driven ideas</title>
-<link>https://vitalik.ca/general/2025/08/12/ideas.html</link>
-<guid>https://vitalik.ca/general/2025/08/12/ideas.html</guid>
+<title>"I support it only if it's open source" should be a more common viewpoint</title>
+<link>https://vitalik.ca/general/2025/08/12/onlyopensource.html</link>
+<guid>https://vitalik.ca/general/2025/08/12/onlyopensource.html</guid>
 <pubDate>Tue, 12 Aug 2025 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
 
 <item>
-<title>"I support it only if it's open source" should be a more common viewpoint</title>
-<link>https://vitalik.ca/general/2025/08/12/onlyopensource.html</link>
-<guid>https://vitalik.ca/general/2025/08/12/onlyopensource.html</guid>
+<title>On idea-driven ideas</title>
+<link>https://vitalik.ca/general/2025/08/12/ideas.html</link>
+<guid>https://vitalik.ca/general/2025/08/12/ideas.html</guid>
 <pubDate>Tue, 12 Aug 2025 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -380,18 +389,18 @@
 
 
 <item>
-<title>The tree ring model of culture and politics</title>
-<link>https://vitalik.ca/general/2025/03/29/treering.html</link>
-<guid>https://vitalik.ca/general/2025/03/29/treering.html</guid>
+<title>We should talk less about public goods funding and more about open source funding</title>
+<link>https://vitalik.ca/general/2025/03/29/pubos.html</link>
+<guid>https://vitalik.ca/general/2025/03/29/pubos.html</guid>
 <pubDate>Sat, 29 Mar 2025 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
 
 <item>
-<title>We should talk less about public goods funding and more about open source funding</title>
-<link>https://vitalik.ca/general/2025/03/29/pubos.html</link>
-<guid>https://vitalik.ca/general/2025/03/29/pubos.html</guid>
+<title>The tree ring model of culture and politics</title>
+<link>https://vitalik.ca/general/2025/03/29/treering.html</link>
+<guid>https://vitalik.ca/general/2025/03/29/treering.html</guid>
 <pubDate>Sat, 29 Mar 2025 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -839,15 +848,6 @@
 
 
 <item>
-<title>The Revenue-Evil Curve: a different way to think about prioritizing public goods funding</title>
-<link>https://vitalik.ca/general/2022/10/28/revenue_evil.html</link>
-<guid>https://vitalik.ca/general/2022/10/28/revenue_evil.html</guid>
-<pubDate>Fri, 28 Oct 2022 00:00:00 +0000</pubDate>
-<description></description>
-</item>
-
-
-<item>
 <title>我在加密世界的一些个人体验</title>
 <link>https://vitalik.ca/general/2022/10/28/ux_zhCN.html</link>
 <guid>https://vitalik.ca/general/2022/10/28/ux_zhCN.html</guid>
@@ -860,6 +860,15 @@
 <title>收入-邪恶曲线：思考“公共物品融资优先”的另一种方式</title>
 <link>https://vitalik.ca/general/2022/10/28/revenue_evil_zhCN.html</link>
 <guid>https://vitalik.ca/general/2022/10/28/revenue_evil_zhCN.html</guid>
+<pubDate>Fri, 28 Oct 2022 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
+<title>The Revenue-Evil Curve: a different way to think about prioritizing public goods funding</title>
+<link>https://vitalik.ca/general/2022/10/28/revenue_evil.html</link>
+<guid>https://vitalik.ca/general/2022/10/28/revenue_evil.html</guid>
 <pubDate>Fri, 28 Oct 2022 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -1109,18 +1118,18 @@
 
 
 <item>
-<title>Blockchain voting is overrated among uninformed people but underrated among informed people</title>
-<link>https://vitalik.ca/general/2021/05/25/voting2.html</link>
-<guid>https://vitalik.ca/general/2021/05/25/voting2.html</guid>
+<title>La votación mediante blockchain está sobrevalorada entre personas desinformadas pero subestimada entre personas informadas</title>
+<link>https://vitalik.ca/general/2021/05/25/voting2_ES.html</link>
+<guid>https://vitalik.ca/general/2021/05/25/voting2_ES.html</guid>
 <pubDate>Tue, 25 May 2021 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
 
 <item>
-<title>La votación mediante blockchain está sobrevalorada entre personas desinformadas pero subestimada entre personas informadas</title>
-<link>https://vitalik.ca/general/2021/05/25/voting2_ES.html</link>
-<guid>https://vitalik.ca/general/2021/05/25/voting2_ES.html</guid>
+<title>Blockchain voting is overrated among uninformed people but underrated among informed people</title>
+<link>https://vitalik.ca/general/2021/05/25/voting2.html</link>
+<guid>https://vitalik.ca/general/2021/05/25/voting2.html</guid>
 <pubDate>Tue, 25 May 2021 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -1235,18 +1244,18 @@
 
 
 <item>
-<title>Why Proof of Stake (Nov 2020)</title>
-<link>https://vitalik.ca/general/2020/11/06/pos2020.html</link>
-<guid>https://vitalik.ca/general/2020/11/06/pos2020.html</guid>
+<title>為什麼權益證明棒棒的（2020 年十一月）</title>
+<link>https://vitalik.ca/general/2020/11/06/pos2020_zhTW.html</link>
+<guid>https://vitalik.ca/general/2020/11/06/pos2020_zhTW.html</guid>
 <pubDate>Fri, 06 Nov 2020 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
 
 <item>
-<title>為什麼權益證明棒棒的（2020 年十一月）</title>
-<link>https://vitalik.ca/general/2020/11/06/pos2020_zhTW.html</link>
-<guid>https://vitalik.ca/general/2020/11/06/pos2020_zhTW.html</guid>
+<title>Why Proof of Stake (Nov 2020)</title>
+<link>https://vitalik.ca/general/2020/11/06/pos2020.html</link>
+<guid>https://vitalik.ca/general/2020/11/06/pos2020.html</guid>
 <pubDate>Fri, 06 Nov 2020 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -1541,18 +1550,18 @@
 
 
 <item>
-<title>Sharding FAQ</title>
-<link>https://vitalik.ca/general/2017/12/31/sharding_faq.html</link>
-<guid>https://vitalik.ca/general/2017/12/31/sharding_faq.html</guid>
+<title>Proof of Stake FAQ</title>
+<link>https://vitalik.ca/general/2017/12/31/pos_faq.html</link>
+<guid>https://vitalik.ca/general/2017/12/31/pos_faq.html</guid>
 <pubDate>Sun, 31 Dec 2017 00:00:00 +0000</pubDate>
 <description></description>
 </item>
 
 
 <item>
-<title>Proof of Stake FAQ</title>
-<link>https://vitalik.ca/general/2017/12/31/pos_faq.html</link>
-<guid>https://vitalik.ca/general/2017/12/31/pos_faq.html</guid>
+<title>Sharding FAQ</title>
+<link>https://vitalik.ca/general/2017/12/31/sharding_faq.html</link>
+<guid>https://vitalik.ca/general/2017/12/31/sharding_faq.html</guid>
 <pubDate>Sun, 31 Dec 2017 00:00:00 +0000</pubDate>
 <description></description>
 </item>
@@ -1721,15 +1730,6 @@
 
 
 <item>
-<title>Über Kollusion</title>
-<link>https://vitalik.ca/general/2000/01/01/On_Collusion_DE.html</link>
-<guid>https://vitalik.ca/general/2000/01/01/On_Collusion_DE.html</guid>
-<pubDate>Sat, 01 Jan 2000 00:00:00 +0000</pubDate>
-<description></description>
-</item>
-
-
-<item>
 <title>Situazioni di collusione</title>
 <link>https://vitalik.ca/general/2000/01/01/On_Collusion_IT.html</link>
 <guid>https://vitalik.ca/general/2000/01/01/On_Collusion_IT.html</guid>
@@ -1742,6 +1742,15 @@
 <title>Zmowa</title>
 <link>https://vitalik.ca/general/2000/01/01/On_Collusion_Polish.html</link>
 <guid>https://vitalik.ca/general/2000/01/01/On_Collusion_Polish.html</guid>
+<pubDate>Sat, 01 Jan 2000 00:00:00 +0000</pubDate>
+<description></description>
+</item>
+
+
+<item>
+<title>Über Kollusion</title>
+<link>https://vitalik.ca/general/2000/01/01/On_Collusion_DE.html</link>
+<guid>https://vitalik.ca/general/2000/01/01/On_Collusion_DE.html</guid>
 <pubDate>Sat, 01 Jan 2000 00:00:00 +0000</pubDate>
 <description></description>
 </item>
